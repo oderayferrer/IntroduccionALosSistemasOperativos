@@ -1,0 +1,5 @@
+-  Debug de procesos, definición de protocolos de comunicación, gestión de aplicaciones (compilador, editor, aplicaciones de usuario)
+- En este modo se llevan a cabo todas las tareas que no requieran accesos privilegiados 
+- En este modo no se puede interactuar con el hardware 
+- El proceso trabaja en su propio espacio de direcciones
+- procesa en la [[CPU]]

@@ -1,0 +1,4 @@
+- **Gestión de procesos**: Creación y terminación , planificación, intercambio, sincronización y soporte para la comunicación entre procesos.
+- **Gestión de memoria**: Reserva de espacio de direcciones para los procesos, Swapping, Gestión y páginas de segmentos 
+- **Gestión E/S**: Gestión de buffers, reserva de canales de E/S y de dispositivos de los procesos 
+- **Funciones de soporte**: Gestión de interrupciones, auditoría, monitoreo.
