@@ -1,49 +1,40 @@
-# Introducción a los Sistemas Operativos
+# 📚 Introducción a los Sistemas Operativos - UNLP
 
-Este repositorio contiene la resolución de las prácticas, ejercicios y trabajos correspondientes a la materia **Introducción a los Sistemas Operativos**. El curso estudia cómo funciona un sistema operativo por dentro y cómo se utiliza desde la línea de comandos, con foco en GNU/Linux.
-
----
+¡Hola! En este repositorio voy subiendo las resoluciones de las prácticas, mis apuntes de teoría y el material de la materia Introducción a los Sistemas Operativos, cursada en la Facultad de Informática de la UNLP.
 
 ## ⚠️ Disclaimer
 > [!IMPORTANT]
-> Las resoluciones compartidas en este repositorio son de carácter personal. No representan las soluciones oficiales de las cátedras.
+> Las resoluciones compartidas en este repositorio son de carácter personal. No representan necesariamente las soluciones oficiales de las cátedras. Úsalos como guía de estudio.
 
----
+> [!NOTE]
+> Los ejercicios que no figuran todavía no los hice. Este repositorio está en proceso.
 
-## 📚 Estructura del Repositorio
+## 🚀 Tecnologías Utilizadas
 
-El contenido se organiza según los temas principales de la materia:
+* **Sistema operativo:** GNU/Linux
+* **Lenguaje:** Bash (shell scripting)
+* **Apuntes:** Markdown
+* **Control de Versiones:** Git & GitHub
 
-### 1. Conceptos Generales de Sistemas Operativos
-* **Conceptos clave:** Funciones y estructura de un sistema operativo, núcleo (kernel), llamadas al sistema, modos de ejecución, interrupciones.
+## 📁 Prácticas Resueltas
 
-### 2. Uso de GNU/Linux
-Manejo del sistema desde la terminal.
+🔹 [Práctica 1: GNU/Linux](https://github.com/oderayferrer/IntroduccionALosSistemasOperativos/blob/main/Pr%C3%A1ctica/GNU-Linux.md)
+🔹 [Práctica 2: Procesos y algoritmos de Scheduling](https://github.com/oderayferrer/IntroduccionALosSistemasOperativos/blob/main/Pr%C3%A1ctica/Practica%202.md)
+🔹 [Práctica 3: Comandos y Shell Scripting](https://github.com/oderayferrer/IntroduccionALosSistemasOperativos/blob/main/Pr%C3%A1ctica/Practica%203.md)
 
-* **Conceptos clave:** Comandos básicos, sistema de archivos y jerarquía de directorios, usuarios, grupos y permisos, redirecciones y pipes, gestión de paquetes, instalación y particionado.
+## 📝 Apuntes de Teoría
 
-### 3. Shell Scripting
-Automatización de tareas mediante scripts.
+En la carpeta [Teoría](https://github.com/oderayferrer/IntroduccionALosSistemasOperativos/tree/main/Teor%C3%ADa) dejo mis apuntes y guías de estudio para los parciales: sistema operativo, kernel, modos de ejecución, system calls, procesos, PCB, fork, memoria y PATH.
 
-* **Lenguaje:** Bash
-* **Conceptos clave:** Variables, estructuras de control, funciones, parámetros, manejo de archivos y cadenas, expresiones regulares.
+## 📖 Material de la Materia
 
-### 4. Procesos, Memoria y Entrada/Salida
-* **Conceptos clave:** Estados de un proceso, planificación (scheduling), concurrencia y sincronización, memoria virtual (paginación y segmentación), dispositivos de E/S y sistemas de archivos.
+🔹 [Trabajos Prácticos (enunciados)](https://github.com/oderayferrer/IntroduccionALosSistemasOperativos/tree/main/TPs)
+🔹 [Explicaciones de las prácticas](https://github.com/oderayferrer/IntroduccionALosSistemasOperativos/tree/main/Explicaciones%20Practicas)
+🔹 [Materiales y transparencias](https://github.com/oderayferrer/IntroduccionALosSistemasOperativos/tree/main/Materiales%20y%20Transparencias): introducción, procesos, administración de memoria, entrada/salida, filesystem y buffer cache.
+🔹 [Fotos y diagramas](https://github.com/oderayferrer/IntroduccionALosSistemasOperativos/tree/main/Fotos): arquitectura Von Neumann, CPU, buses, jerarquía de memoria y system calls.
 
----
+## 📬 Contacto
 
-## 🛠️ Tecnologías y Herramientas
+¿Tenés alguna duda, querés conectar o tenés alguna corrección?
 
-* **GNU/Linux:** Distribución utilizada en la cursada (por ejemplo, Debian), en máquina virtual o instalación local.
-* **Bash:** Intérprete de comandos para los scripts.
-* **VirtualBox / VMware:** Para virtualizar el sistema operativo (opcional).
-
----
-
-## 🚀 Cómo ejecutar los scripts
-
-Cada carpeta puede tener sus propias instrucciones, pero a nivel general:
-
-* **Dar permisos de ejecución:** `chmod +x nombre_script.sh`
-* **Ejecutar el script:** `./nombre_script.sh` (o `bash nombre_script.sh`), pasando los parámetros que corresponda.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/oderay-ferrer)
